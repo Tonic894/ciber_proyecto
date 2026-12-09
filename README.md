@@ -26,10 +26,10 @@ clasificadata/
 Requiere Python 3.9 o superior.
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py             # interfaz gráfica
-python demo_consola.py           # demo por consola (genera ./reporte_clasificacion/)
+python demo_consola.py           # demo por consola
 python -m unittest discover -s tests -v   # pruebas
 ```
 El núcleo (`clasificador.py`) usa solo la librería estándar; Streamlit es necesario únicamente

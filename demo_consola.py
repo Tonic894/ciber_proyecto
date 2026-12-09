@@ -1,4 +1,4 @@
-"""Demostración por consola (equivale al main() del código original, mejorado)."""
+"""Demostración por consola"""
 
 from clasificador import (ErrorDeReporte, ErrorDeValidacion, Inventario, exportar_reportes,
                           formatear_resumen)

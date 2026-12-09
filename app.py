@@ -1,9 +1,6 @@
 """
 ClasificaData - Interfaz gráfica con Streamlit.
 Ejecutar con:  streamlit run app.py
-
-Todo ocurre en la memoria de tu navegador/sesión: no se guarda nada en disco
-ni se envía a ningún servidor. Solo se descargan los reportes que tú pidas.
 """
 
 import pandas as pd
@@ -16,14 +13,14 @@ from muestras_ficticias import MUESTRAS_PRUEBA
 
 st.set_page_config(page_title="ClasificaData", page_icon="🛡️", layout="wide")
 
-# --- Estado de la sesión (el inventario vive solo mientras la pestaña está abierta)
+# --- Estado de la sesión 
 if "inventario" not in st.session_state:
     st.session_state.inventario = Inventario()
 if "vista_previa" not in st.session_state:
     st.session_state.vista_previa = None
 inv: Inventario = st.session_state.inventario
 
-# --- Barra lateral: datos de demostración
+# --- Barra lateral
 with st.sidebar:
     st.header("🛡️ ClasificaData")
     st.caption("Clasificación de información · uso defensivo y educativo")
